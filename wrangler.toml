@@ -1,0 +1,14 @@
+name = "discord-openai-bot"
+main = "build/worker/shim.mjs"
+compatibility_date = "2023-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "cargo install -q worker-build && worker-build --release"
+
+[vars]
+# Add any public environment variables here
+
+# Secrets (add via wrangler secret put)
+# OPENAI_API_KEY = "your-key-here" (use wrangler secret put OPENAI_API_KEY)
+# DISCORD_BOT_TOKEN = "your-token-here" (use wrangler secret put DISCORD_BOT_TOKEN)
